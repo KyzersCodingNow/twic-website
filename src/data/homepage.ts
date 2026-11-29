@@ -93,19 +93,23 @@ export const PUBLIC_RECORD = [
 ] as const;
 
 // Exact text from Kevin's screenshots. Personal audience comments from 2024,
-// not current institutional endorsements. Original URLs not recovered.
+// not current institutional endorsements. Provenance is in homepage-evidence.md.
 export const AUDIENCE_REACTIONS = [
   {
     quote: "Cancelled all those crypto newsletter subs this is all I need",
     name: "Lily Liu",
+    role: "President, Solana Foundation",
     date: "June 28, 2024",
     dateTime: "2024-06-28",
+    sourceUrl: null,
   },
   {
-    quote: "highlight of my week",
-    name: "Alex Scott",
-    date: "June 28, 2024",
-    dateTime: "2024-06-28",
+    quote: "must watch, sound on",
+    name: "Raj Gokal",
+    role: "Co-founder, Solana",
+    date: "November 23, 2024",
+    dateTime: "2024-11-23",
+    sourceUrl: "https://x.com/rajgokal/status/1860429146381291768",
   },
 ] as const;
 

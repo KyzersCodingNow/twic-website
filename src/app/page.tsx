@@ -159,7 +159,14 @@ export default function Home() {
               {AUDIENCE_REACTIONS.map((reaction) => (
                 <figure className={styles.quote} key={reaction.name}>
                   <blockquote>“{reaction.quote}”</blockquote>
-                  <figcaption><strong>{reaction.name}</strong><span>On X · <time dateTime={reaction.dateTime}>{reaction.date}</time></span></figcaption>
+                  <figcaption>
+                    <strong>{reaction.name}</strong>
+                    <span>{reaction.role}</span>
+                    <span className={styles.quoteDate}>
+                      {reaction.sourceUrl ? <a href={reaction.sourceUrl} target="_blank" rel="noopener noreferrer">On X</a> : "On X"}
+                      {" · "}<time dateTime={reaction.dateTime}>{reaction.date}</time>
+                    </span>
+                  </figcaption>
                 </figure>
               ))}
             </div>

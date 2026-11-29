@@ -69,9 +69,12 @@
 .quoteGrid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 6rem; margin-top: 1.75rem; }
 .quote + .quote { border-left: 1px solid #15151535; padding-left: 3rem; }
 .quote blockquote { font-size: clamp(1.65rem, 2.5vw, 2.65rem); font-weight: 500; line-height: 1.25; letter-spacing: -.035em; }
-.quote figcaption { display: flex; align-items: baseline; gap: .85rem; flex-wrap: wrap; margin-top: 1.5rem; line-height: 1.5; }
+.quote figcaption { display: flex; align-items: baseline; gap: .3rem .85rem; flex-wrap: wrap; margin-top: 1.5rem; line-height: 1.5; }
 .quote figcaption strong { font-size: .875rem; font-weight: 700; color: var(--carbon); }
 .quote figcaption > span { font-size: .8125rem; color: var(--muted); }
+.quoteDate { flex-basis: 100%; }
+.quoteDate a { text-decoration: underline; text-underline-offset: .2em; }
+.quoteDate a:hover { color: var(--carbon); }
 .record { border-top: 1px solid #15151535; scroll-margin-top: 1rem; }
 .recordInner { display: grid; grid-template-columns: .95fr 1.05fr; gap: 8%; padding-block: 5rem 3.25rem; }
 .recordIntro { scroll-margin-top: 2rem; }

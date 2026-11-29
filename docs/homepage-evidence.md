@@ -75,20 +75,34 @@ The temporary extraction inventory is under
 
 ## Historical audience reactions
 
-The user supplied the audience-collage and Lily Liu slides on **November 26,
-2026**. Those screenshots, rather than independently retrieved original posts,
-are the source for these quotations:
+The user supplied the audience, operator, and Lily Liu slides on **November 26,
+2026**. The November 29 revision replaces Alex Scott's reaction with an excerpt
+from Raj Gokal's comment about the original series. The supplied screenshots
+are the source for the wording and historical dates:
 
 | Name | Exact displayed text | Date visible in supplied screenshot |
 | --- | --- | --- |
 | Lily Liu | “Cancelled all those crypto newsletter subs this is all I need” | June 28, 2024 |
-| Alex Scott | “highlight of my week” | June 28, 2024 |
+| Raj Gokal | “must watch, sound on” | November 23, 2024 |
 
-The original quotation URLs were not recovered. Do not invent post links or
-claim independent verification of the original posts. Preserve the wording and
-historical dates. These are personal audience reactions, not current corporate
-endorsements, evidence of funding, or endorsements of Kevin's later criticisms.
-The homepage intentionally omits corporate titles from these attributions.
+Raj's excerpt is the final line of his personal comment quoting “This Week in
+Crypto: Age of Solana.” It omits the earlier Austin-relocation remark and does
+not represent that remark as a factual claim about the show's impact.
+
+The [indexed copy of Raj's post](https://w.twstalker.com/rajgokal/status/1860429146381291768)
+corroborates the excerpt and supplies the post identifier used for the homepage's
+[X source link](https://x.com/rajgokal/status/1860429146381291768). Direct retrieval
+from X returned 403 during review; the original post's current availability was
+not independently confirmed. Lily's original post URL remains unrecovered.
+
+Attribution now includes brief roles so visitors can identify the speakers:
+“Co-founder, Solana” is supported by [Raj's own website](https://rajgokal.com/),
+and “President, Solana Foundation” by [Lily's Solana Policy Institute speaker
+biography](https://www.solanapolicyinstitute.org/summit/speakers/lily-liu), checked
+November 29, 2026. These roles identify the people; they do not convert their
+personal comments into corporate endorsements. Preserve the quoted wording and
+historical dates. Neither quote is evidence of funding or an endorsement of
+Kevin's later criticisms.
 
 ## Contact and return paths
 
