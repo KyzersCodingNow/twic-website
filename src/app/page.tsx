@@ -103,7 +103,7 @@ export default function Home() {
               <h2 id="record-title" className={styles.sectionTitle}>The record behind the perspective.</h2>
               <p className={styles.hostName}>Kevin Ricoy <span>Creator &amp; host</span></p>
               <p>Kevin came to crypto as a builder, creating a music app with Kin before working in communications and community roles at Kik, the Kin Foundation, and the Solana Foundation.</p>
-              <p>That experience gives the show its context. His writing and the coverage of his work make the perspective behind it something you can explore for yourself.</p>
+              <p>TWIC brings that experience to the news and the people behind it. Enough context to ask a better question. Enough perspective to see the funny side.</p>
               <a href={HOST_PROFILE_URL} className={styles.textLink} target="_blank" rel="noopener noreferrer">Read the Blockworks profile</a>
             </div>
             <div className={styles.recordList}>
